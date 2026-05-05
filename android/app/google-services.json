@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "492127048359",
+    "project_id": "mi-panaderia-crud",
+    "storage_bucket": "mi-panaderia-crud.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:492127048359:android:e6d4fbcf0bb07864a28182",
+        "android_client_info": {
+          "package_name": "com.example.panaderia_crud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCs7ZkSCSAU6wZJHHB4KE4Id1rBqRL8qrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "966659347709",
+    "project_id": "bdpanaderia-528b3",
+    "storage_bucket": "bdpanaderia-528b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:966659347709:android:8a687d2b8b8bd6eeb39a94",
+        "android_client_info": {
+          "package_name": "com.example.panaderia_crud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzUtl0xJf927v2mjHwDafLAig-2VBWFlQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
